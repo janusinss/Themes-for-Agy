@@ -50,6 +50,12 @@ Light-mode half of the paired **50-theme** Antigravity port of [`anthropics/clau
 - **Tuning the veil:** Adjust the `stop-opacity` values in `assets/col-<id>.svg` to soften or deepen prose contrast behind chat messages, lower/raise `wallpapers.chat.opacity` in `themes/<id>.json` for wallpaper intensity, or remove `"chatColumn"` from a theme JSON for raw un-veiled wallpaper.
 - **Motion & accessibility:** All 25 scenes animate on GPU-composited `transform`/`opacity` paths inside secure `<img>` mode and honor `@media (prefers-reduced-motion: reduce)`.
 
+## 144Hz Performance
+
+- **GPU-composited layer grouping:** Duplicate-phase animated specks, ripples, stars, and drifting cloud layers are grouped into lean compositor `<g>` layers animating strictly `transform`/`opacity` (zero filter/backdrop-blur passes).
+- **Zero idle VRAM waste:** Targeted `will-change` hints apply only to active animated layers and reset to `will-change: auto` under `@media (prefers-reduced-motion: reduce)`.
+- **Lossless tightening:** Redundant shadow-only sub-animations and dead CSS rules are trimmed without altering SVG geometry, palettes, `viewBox`, or motion fidelity.
+
 ## Attribution & License
 
 Original artwork and theme concepts from Anthropic (`anthropics/claude-plugins-official`, `plugins/theme-examples`), Apache License 2.0. See [LICENSE](LICENSE).
