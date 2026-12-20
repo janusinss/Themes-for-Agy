@@ -1,0 +1,62 @@
+{
+  "id": "honu-lagoon-night",
+  "label": "Honu Lagoon",
+  "mode": "dark",
+  "seeds": {
+    "background": "#071e2b",
+    "foreground": "#e1f6f8",
+    "primary": "#45d9cd",
+    "primaryForeground": "#041c24",
+    "codeForeground": "#b2ecee",
+    "sidebar": "#051722cc",
+    "sidebarStrong": "#051722ec",
+    "card": "#0c2d3ecc",
+    "cardStrong": "#103a4fec",
+    "homeGlow": "#4ef0e833",
+    "border": "#3fb9c455",
+    "borderStrong": "#7be8e688",
+    "cardBorder": "#4ad6cf55",
+    "cardBorderStrong": "#8df2ea99",
+    "link": "#6de8e4",
+    "success": "#63e6b8",
+    "warning": "#f2cf7e",
+    "error": "#f592a6"
+  },
+  "syntax": {
+    "comment": "#7cb0bc",
+    "punctuation": "#9cc8d2",
+    "property": "#7ae6e0",
+    "deleted": "#f592a6",
+    "inserted": "#63e6b8",
+    "tag": "#f0a0bd",
+    "constant": "#f2cf7e",
+    "number": "#f2c482",
+    "string": "#82e8c8",
+    "attrName": "#8eddf0",
+    "builtin": "#5fd8e0",
+    "operator": "#a4d4dc",
+    "variable": "#e1f6f8",
+    "attrValue": "#82e8c8",
+    "keyword": "#f2a4c2",
+    "function": "#82ecff",
+    "className": "#b0e4f5",
+    "regex": "#f2b29c"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/honu-lagoon-night.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/honu-lagoon-night.svg",
+      "rendering": "auto",
+      "opacity": 0.44
+    },
+    "chatColumn": {
+      "src": "assets/col-honu-lagoon-night.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

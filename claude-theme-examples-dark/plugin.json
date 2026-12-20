@@ -1,0 +1,17 @@
+{
+  "name": "claude-theme-examples-dark",
+  "displayName": "Theme Examples — Dark (25)",
+  "description": "All 25 Dark-mode animated SVG themes (17 upstream + 6 upstream still.ts alternates + 2 bespoke Dark twins) with Home and Chat wallpapers and adaptive feathered frosted chatColumn veils. Paired with claude-theme-examples-light for complete 50/50 Light and Dark coverage.",
+  "version": "2.0.0",
+  "logo": "assets/logo.svg",
+  "homepage": "https://github.com/anthropics/claude-plugins-official/tree/73c8cf3ea7e296057b467990f2f5d61b4c922260/plugins/theme-examples",
+  "repository": "https://github.com/anthropics/claude-plugins-official",
+  "author": {
+    "name": "Anthropic (ported for Antigravity)"
+  },
+  "suggestedPrompts": [
+    "List all 25 Dark presets and their paired Light counterparts",
+    "Adjust chat wallpaper opacity on Koi Pond or Night Reef",
+    "Tune the frosted chatColumn veil strength on Aurora or Star Chart"
+  ]
+}

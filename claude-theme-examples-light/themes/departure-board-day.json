@@ -1,0 +1,62 @@
+{
+  "id": "departure-board-day",
+  "label": "Departure Board",
+  "mode": "light",
+  "seeds": {
+    "background": "#f4ede0",
+    "foreground": "#2b2016",
+    "primary": "#8f4408",
+    "primaryForeground": "#fbf6ee",
+    "codeForeground": "#5e330b",
+    "sidebar": "#eae0cdd4",
+    "sidebarStrong": "#dfd2baef",
+    "card": "#fbf7efe0",
+    "cardStrong": "#fefcf8f4",
+    "homeGlow": "#b864161e",
+    "border": "#6e512e30",
+    "borderStrong": "#6e512e5e",
+    "cardBorder": "#6b4d2828",
+    "cardBorderStrong": "#6b4d2854",
+    "link": "#0d6356",
+    "success": "#0e664f",
+    "warning": "#8f4807",
+    "error": "#a33322"
+  },
+  "syntax": {
+    "comment": "#695843",
+    "punctuation": "#544432",
+    "property": "#0d6356",
+    "deleted": "#a33322",
+    "inserted": "#0e664f",
+    "tag": "#964608",
+    "constant": "#874208",
+    "number": "#8f4807",
+    "string": "#0e614e",
+    "attrName": "#6e3d0c",
+    "builtin": "#0c5e54",
+    "operator": "#4a3926",
+    "variable": "#2b2016",
+    "attrValue": "#0e614e",
+    "keyword": "#944306",
+    "function": "#7d3d07",
+    "className": "#0c5e58",
+    "regex": "#9c3b1e"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/departure-board-day.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/departure-board-day.svg",
+      "rendering": "auto",
+      "opacity": 0.46
+    },
+    "chatColumn": {
+      "src": "assets/col-departure-board-day.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

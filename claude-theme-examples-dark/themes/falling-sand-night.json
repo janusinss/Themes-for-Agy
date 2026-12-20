@@ -1,0 +1,62 @@
+{
+  "id": "falling-sand-night",
+  "label": "Falling Sand",
+  "mode": "dark",
+  "seeds": {
+    "background": "#1C1424",
+    "foreground": "#F7ECE0",
+    "primary": "#F0BA78",
+    "primaryForeground": "#1C1424",
+    "codeForeground": "#F3C996",
+    "sidebar": "#140E1B",
+    "sidebarStrong": "#0D0912",
+    "card": "#2A1F33",
+    "cardStrong": "#352840",
+    "homeGlow": "#E09A582C",
+    "border": "#F0BA7824",
+    "borderStrong": "#F0BA784A",
+    "cardBorder": "#E09A5838",
+    "cardBorderStrong": "#F0BA785E",
+    "link": "#F0BA78",
+    "success": "#83E3B8",
+    "warning": "#F7CE80",
+    "error": "#FFA2A8"
+  },
+  "syntax": {
+    "comment": "#BCA9B8",
+    "punctuation": "#C5D0D8",
+    "property": "#89D6DF",
+    "deleted": "#FF9B9B",
+    "inserted": "#7EE7C2",
+    "tag": "#FFA8C5",
+    "constant": "#F4C27D",
+    "number": "#F4C27D",
+    "string": "#9AE6B4",
+    "attrName": "#8CD6FF",
+    "builtin": "#CBB6FF",
+    "operator": "#C8D3DC",
+    "variable": "#F7ECE0",
+    "attrValue": "#9AE6B4",
+    "keyword": "#F0BA78",
+    "function": "#7CCBFF",
+    "className": "#D8BFFF",
+    "regex": "#F3A9D8"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/falling-sand-night.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/falling-sand-night.svg",
+      "rendering": "auto",
+      "opacity": 0.45
+    },
+    "chatColumn": {
+      "src": "assets/col-falling-sand-night.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

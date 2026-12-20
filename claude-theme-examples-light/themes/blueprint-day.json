@@ -1,0 +1,62 @@
+{
+  "id": "blueprint-day",
+  "label": "Blueprint",
+  "mode": "light",
+  "seeds": {
+    "background": "#f0f4f8",
+    "foreground": "#102844",
+    "primary": "#1c4f82",
+    "primaryForeground": "#f4f8fc",
+    "codeForeground": "#183e66",
+    "sidebar": "#e4ecf4cc",
+    "sidebarStrong": "#dbe5f0f0",
+    "card": "#f8fbffd9",
+    "cardStrong": "#fbfdfff2",
+    "homeGlow": "#b85d282e",
+    "border": "#1c4f822b",
+    "borderStrong": "#1c4f824d",
+    "cardBorder": "#1c4f8226",
+    "cardBorderStrong": "#b85d2855",
+    "link": "#18518a",
+    "success": "#17694b",
+    "warning": "#945208",
+    "error": "#a82d2d"
+  },
+  "syntax": {
+    "comment": "#4d6782",
+    "punctuation": "#2f4b69",
+    "property": "#18548a",
+    "deleted": "#a82d2d",
+    "inserted": "#17694b",
+    "tag": "#9c471b",
+    "constant": "#8c4a12",
+    "number": "#9c471b",
+    "string": "#17664b",
+    "attrName": "#1d578c",
+    "builtin": "#155988",
+    "operator": "#345475",
+    "variable": "#102844",
+    "attrValue": "#1a684f",
+    "keyword": "#a1461a",
+    "function": "#144e8c",
+    "className": "#7f4f0e",
+    "regex": "#9e3b4e"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/blueprint-day.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/blueprint-day.svg",
+      "rendering": "auto",
+      "opacity": 0.44
+    },
+    "chatColumn": {
+      "src": "assets/col-blueprint-day.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

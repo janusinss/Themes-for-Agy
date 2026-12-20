@@ -1,0 +1,62 @@
+{
+  "id": "field-lines-night",
+  "label": "Field Lines",
+  "mode": "dark",
+  "seeds": {
+    "background": "#22282B",
+    "foreground": "#EEF0E8",
+    "primary": "#8FC4E8",
+    "primaryForeground": "#182126",
+    "codeForeground": "#9CD0EE",
+    "sidebar": "#1A1F22",
+    "sidebarStrong": "#121618",
+    "card": "#2D3539",
+    "cardStrong": "#384247",
+    "homeGlow": "#8FC4E828",
+    "border": "#8FC4E824",
+    "borderStrong": "#8FC4E848",
+    "cardBorder": "#8FC4E834",
+    "cardBorderStrong": "#8FC4E85A",
+    "link": "#8FC4E8",
+    "success": "#82E4BC",
+    "warning": "#F3C87D",
+    "error": "#FFA3A3"
+  },
+  "syntax": {
+    "comment": "#A9B6B9",
+    "punctuation": "#C5D0D8",
+    "property": "#89D6DF",
+    "deleted": "#FF9B9B",
+    "inserted": "#7EE7C2",
+    "tag": "#FFA8C5",
+    "constant": "#F4C27D",
+    "number": "#F4C27D",
+    "string": "#9AE6B4",
+    "attrName": "#8CD6FF",
+    "builtin": "#CBB6FF",
+    "operator": "#C8D3DC",
+    "variable": "#EEF0E8",
+    "attrValue": "#9AE6B4",
+    "keyword": "#FFA894",
+    "function": "#7CCBFF",
+    "className": "#D8BFFF",
+    "regex": "#F3A9D8"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/field-lines-night.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/field-lines-night.svg",
+      "rendering": "auto",
+      "opacity": 0.5
+    },
+    "chatColumn": {
+      "src": "assets/col-field-lines-night.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

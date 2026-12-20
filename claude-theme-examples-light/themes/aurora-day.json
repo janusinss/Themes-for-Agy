@@ -1,0 +1,62 @@
+{
+  "id": "aurora-day",
+  "label": "Aurora",
+  "mode": "light",
+  "seeds": {
+    "background": "#eef4fa",
+    "foreground": "#152038",
+    "primary": "#166b60",
+    "primaryForeground": "#f2fcfa",
+    "codeForeground": "#1d3d52",
+    "sidebar": "#e1eaf4cc",
+    "sidebarStrong": "#d7e3f0f0",
+    "card": "#f8fbffd9",
+    "cardStrong": "#fcfdfff2",
+    "homeGlow": "#47bfa638",
+    "border": "#3f538026",
+    "borderStrong": "#3f538047",
+    "cardBorder": "#5f4fb824",
+    "cardBorderStrong": "#5f4fb842",
+    "link": "#145c7d",
+    "success": "#166950",
+    "warning": "#875308",
+    "error": "#a82d52"
+  },
+  "syntax": {
+    "comment": "#4f5f7a",
+    "punctuation": "#334361",
+    "property": "#156368",
+    "deleted": "#a82d52",
+    "inserted": "#166950",
+    "tag": "#613da8",
+    "constant": "#854c08",
+    "number": "#8f4a14",
+    "string": "#17664e",
+    "attrName": "#245494",
+    "builtin": "#156275",
+    "operator": "#3b4c6e",
+    "variable": "#152038",
+    "attrValue": "#1a6850",
+    "keyword": "#5d39a3",
+    "function": "#14588c",
+    "className": "#6b3896",
+    "regex": "#a33362"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/aurora-day.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/aurora-day.svg",
+      "rendering": "auto",
+      "opacity": 0.44
+    },
+    "chatColumn": {
+      "src": "assets/col-aurora-day.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

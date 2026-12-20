@@ -1,0 +1,62 @@
+{
+  "id": "semicolony-night",
+  "label": "Semicolony",
+  "mode": "dark",
+  "seeds": {
+    "background": "#13161C",
+    "foreground": "#F0EFEA",
+    "primary": "#C9D4F2",
+    "primaryForeground": "#13161C",
+    "codeForeground": "#9ED1F5",
+    "sidebar": "#0D0F14",
+    "sidebarStrong": "#080A0D",
+    "card": "#1E232C",
+    "cardStrong": "#282F3B",
+    "homeGlow": "#A8B8E026",
+    "border": "#C9D4F224",
+    "borderStrong": "#C9D4F248",
+    "cardBorder": "#C9D4F232",
+    "cardBorderStrong": "#C9D4F256",
+    "link": "#A9CCF5",
+    "success": "#83E3B8",
+    "warning": "#F4CA7D",
+    "error": "#FFA2A8"
+  },
+  "syntax": {
+    "comment": "#9DA6B5",
+    "punctuation": "#C5D0D8",
+    "property": "#89D6DF",
+    "deleted": "#FF9B9B",
+    "inserted": "#7EE7C2",
+    "tag": "#FFA8C5",
+    "constant": "#F4C27D",
+    "number": "#F4C27D",
+    "string": "#9AE6B4",
+    "attrName": "#8CD6FF",
+    "builtin": "#CBB6FF",
+    "operator": "#C8D3DC",
+    "variable": "#F0EFEA",
+    "attrValue": "#9AE6B4",
+    "keyword": "#C9D4F2",
+    "function": "#7CCBFF",
+    "className": "#D8BFFF",
+    "regex": "#F3A9D8"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/semicolony-night.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/semicolony-night.svg",
+      "rendering": "auto",
+      "opacity": 0.48
+    },
+    "chatColumn": {
+      "src": "assets/col-semicolony-night.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

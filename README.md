@@ -1,52 +1,57 @@
 # Themes for Agy
 
-**29 animated themes** for Google Antigravity (12 Light, 17 Dark) with a soft frosted reading column that automatically adapts to **Narrow**, **Default**, **Wide**, and **Fill** conversation widths.
+**50 animated themes** for Google Antigravity — **every single scene in both Light & Dark mode** (`25 Light + 25 Dark`, packaged as two paired plugins because Antigravity caps each plugin at 32 presets). Every theme includes a soft frosted reading column that automatically adapts to **Narrow**, **Default**, **Wide**, and **Fill** conversation widths.
 
 ![6 featured themes with frosted reading column](previews/veil-showcase.png)
 
-## Install (10 seconds)
+## Install Both (10 seconds)
 
 ### Windows (PowerShell)
 
 ```powershell
-git clone https://github.com/janusinss/Themes-for-Agy.git "$env:TEMP\Themes-for-Agy"; $p = "$env:USERPROFILE\.gemini\config\plugins"; $d = "$p\claude-theme-examples"; New-Item -ItemType Directory -Force $p | Out-Null; Remove-Item -Recurse -Force $d -ErrorAction SilentlyContinue; Copy-Item -Recurse "$env:TEMP\Themes-for-Agy\claude-theme-examples" $d; Remove-Item -Recurse -Force "$env:TEMP\Themes-for-Agy"
+git clone https://github.com/janusinss/Themes-for-Agy.git "$env:TEMP\Themes-for-Agy"; $p = "$env:USERPROFILE\.gemini\config\plugins"; New-Item -ItemType Directory -Force $p | Out-Null; @('claude-theme-examples','claude-theme-examples-light','claude-theme-examples-dark') | ForEach-Object { Remove-Item -Recurse -Force "$p\$_" -ErrorAction SilentlyContinue }; Copy-Item -Recurse "$env:TEMP\Themes-for-Agy\claude-theme-examples-light" "$p\claude-theme-examples-light"; Copy-Item -Recurse "$env:TEMP\Themes-for-Agy\claude-theme-examples-dark" "$p\claude-theme-examples-dark"; Remove-Item -Recurse -Force "$env:TEMP\Themes-for-Agy"
 ```
 
 ### macOS / Linux (Terminal)
 
 ```bash
-git clone https://github.com/janusinss/Themes-for-Agy.git /tmp/Themes-for-Agy && rm -rf ~/.gemini/config/plugins/claude-theme-examples && mkdir -p ~/.gemini/config/plugins && cp -R /tmp/Themes-for-Agy/claude-theme-examples ~/.gemini/config/plugins/claude-theme-examples && rm -rf /tmp/Themes-for-Agy
+git clone https://github.com/janusinss/Themes-for-Agy.git /tmp/Themes-for-Agy && mkdir -p ~/.gemini/config/plugins && rm -rf ~/.gemini/config/plugins/claude-theme-examples ~/.gemini/config/plugins/claude-theme-examples-light ~/.gemini/config/plugins/claude-theme-examples-dark && cp -R /tmp/Themes-for-Agy/claude-theme-examples-light /tmp/Themes-for-Agy/claude-theme-examples-dark ~/.gemini/config/plugins/ && rm -rf /tmp/Themes-for-Agy
 ```
 
 ### No Git? (Manual)
 
 1. Click **Code → Download ZIP** and unzip it.
-2. Copy the **`claude-theme-examples`** folder into:
+2. Copy **`claude-theme-examples-light`** and **`claude-theme-examples-dark`** (either or both!) into:
    - **Windows:** `%USERPROFILE%\.gemini\config\plugins\`
    - **macOS / Linux:** `~/.gemini/config/plugins/`
 
 ## Turn It On
 
-1. In Antigravity, open **Customizations → Plugins → Theme Examples (29 Scenes)** *(restart Antigravity if you don't see it yet)*.
+1. Open Antigravity → **Customizations → Plugins** → **Theme Examples — Light (25)** or **Theme Examples — Dark (25)** *(restart Antigravity if newly copied folders don't show yet)*.
 2. Click **Apply** on any theme card.
 3. Switch themes or return to `Default` anytime in **Settings → Appearance → Preset**.
 
 ![Frosted column across Narrow, Default, Wide, and Fill widths](previews/widths-proof.png)
 
+## All 25 Light ↔ Dark Pairs
+
+![Pairs 1 to 13](previews/pairs-1.png)
+![Pairs 14 to 25](previews/pairs-2.png)
+
 ## Update or Remove
 
-- **Update:** run the Install command above again.
-- **Remove:** delete `claude-theme-examples` from `~/.gemini/config/plugins/` (or `%USERPROFILE%\.gemini\config\plugins\`).
+- **Update:** run the Install command above again (it also cleans up any older single `claude-theme-examples` folder).
+- **Remove:** delete `claude-theme-examples-light` and `claude-theme-examples-dark` from `~/.gemini/config/plugins/` (or `%USERPROFILE%\.gemini\config\plugins\`).
 
 <details>
-<summary><b>All 29 presets & customization</b></summary>
+<summary><b>Customize the frosted column & source details</b></summary>
 
-- **Light (12):** `honu-lagoon`, `koi-mosaic`, `halftone-dawn`, `plotter-tide`, `dither-dunes`, `paper-garden`, `duck-pond`, `falling-sand`, `field-lines`, `garden-beetles`, `ripple-tank`, `semicolony`
-- **Dark (17):** `halftone-dusk`, `plotter-tide-night`, `dither-dunes-night`, `paper-garden-kraft`, `night-reef`, `snow-pines`, `braille-stars`, `teletext-clouds`, `vector-range`, `departure-board`, `blueprint`, `deep-water`, `aurora`, `ember`, `koi-pond-night`, `sea-sparkle-night`, `star-chart-night`
-- **Stronger/softer middle blur:** edit `stop-opacity` in `claude-theme-examples/assets/col-<theme-id>.svg` (or remove `"chatColumn"` from `themes/<theme-id>.json`).
+- **Stronger/softer middle blur:** edit `stop-opacity` in `assets/col-<theme-id>.svg` inside either plugin folder (or remove `"chatColumn"` from `themes/<theme-id>.json`).
+- **Sources:** 4 upstream animated pairs (`halftone-dawn/dusk`, `plotter-tide`, `dither-dunes`, `paper-garden`), 9 upstream `light-dark()` pairs (`duck-pond`, `falling-sand`, `field-lines`, `garden-beetles`, `koi-pond`, `ripple-tank`, `sea-sparkle`, `semicolony`, `star-chart`), and 12 bespoke alternate-mode twins (`honu-lagoon-night`, `koi-mosaic-night`, `night-reef-day`, `snow-pines-day`, `braille-stars-day`, `teletext-clouds-day`, `vector-range-day`, `departure-board-day`, `blueprint-day`, `deep-water-day`, `aurora-day`, `ember-day`).
+- **Motion:** all 50/50 SVGs animate in `<img>` mode and freeze cleanly under `prefers-reduced-motion: reduce`.
 
 </details>
 
 ---
 
-<sub>Ported from Anthropic's [`claude-plugins-official/plugins/theme-examples`](https://github.com/anthropics/claude-plugins-official/tree/73c8cf3ea7e296057b467990f2f5d61b4c922260/plugins/theme-examples) · Apache License 2.0 ([LICENSE](LICENSE))</sub>
+<sub>Based on Anthropic's [`claude-plugins-official/plugins/theme-examples`](https://github.com/anthropics/claude-plugins-official/tree/73c8cf3ea7e296057b467990f2f5d61b4c922260/plugins/theme-examples) · Apache License 2.0 ([LICENSE](LICENSE))</sub>

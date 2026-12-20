@@ -1,0 +1,17 @@
+{
+  "name": "claude-theme-examples-light",
+  "displayName": "Theme Examples — Light (25)",
+  "description": "All 25 Light-mode animated SVG themes (12 upstream + 3 upstream still.ts alternates + 10 bespoke Light twins) with Home and Chat wallpapers and adaptive feathered frosted chatColumn veils. Paired with claude-theme-examples-dark for complete 50/50 Light and Dark coverage.",
+  "version": "2.0.0",
+  "logo": "assets/logo.svg",
+  "homepage": "https://github.com/anthropics/claude-plugins-official/tree/73c8cf3ea7e296057b467990f2f5d61b4c922260/plugins/theme-examples",
+  "repository": "https://github.com/anthropics/claude-plugins-official",
+  "author": {
+    "name": "Anthropic (ported for Antigravity)"
+  },
+  "suggestedPrompts": [
+    "List all 25 Light presets and their paired Dark counterparts",
+    "Adjust chat wallpaper opacity on Koi Pond or Honu Lagoon",
+    "Tune the frosted chatColumn veil strength on Halftone Dawn or Blueprint"
+  ]
+}

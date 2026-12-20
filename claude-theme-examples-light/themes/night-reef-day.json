@@ -1,0 +1,62 @@
+{
+  "id": "night-reef-day",
+  "label": "Night Reef",
+  "mode": "light",
+  "seeds": {
+    "background": "#e4f6f8",
+    "foreground": "#0c2b33",
+    "primary": "#0b7073",
+    "primaryForeground": "#f4fcfd",
+    "codeForeground": "#0f4e5c",
+    "sidebar": "#d4edf1d4",
+    "sidebarStrong": "#c5e6ecef",
+    "card": "#f4fbfce0",
+    "cardStrong": "#fafefef4",
+    "homeGlow": "#0c8f8a22",
+    "border": "#175e6e30",
+    "borderStrong": "#175e6e5c",
+    "cardBorder": "#0f6e7428",
+    "cardBorderStrong": "#0f6e7454",
+    "link": "#0a6173",
+    "success": "#0e684f",
+    "warning": "#8f4e0c",
+    "error": "#a8332f"
+  },
+  "syntax": {
+    "comment": "#466873",
+    "punctuation": "#2f5763",
+    "property": "#0d666a",
+    "deleted": "#a8332f",
+    "inserted": "#0e684f",
+    "tag": "#a83a36",
+    "constant": "#8f4e0c",
+    "number": "#944d0a",
+    "string": "#0f684c",
+    "attrName": "#1d5d82",
+    "builtin": "#484299",
+    "operator": "#1a5c6b",
+    "variable": "#0c2b33",
+    "attrValue": "#0f684c",
+    "keyword": "#583c99",
+    "function": "#0a6173",
+    "className": "#874f0e",
+    "regex": "#a1412b"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/night-reef-day.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/night-reef-day.svg",
+      "rendering": "auto",
+      "opacity": 0.44
+    },
+    "chatColumn": {
+      "src": "assets/col-night-reef-day.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

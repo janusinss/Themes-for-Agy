@@ -1,0 +1,62 @@
+{
+  "id": "braille-stars-day",
+  "label": "Braille Stars",
+  "mode": "light",
+  "seeds": {
+    "background": "#f3efe4",
+    "foreground": "#1b2645",
+    "primary": "#263f7d",
+    "primaryForeground": "#f6f3eb",
+    "codeForeground": "#223463",
+    "sidebar": "#e8e2d2d4",
+    "sidebarStrong": "#ded6c2ef",
+    "card": "#faf7f0e0",
+    "cardStrong": "#fdfcf8f4",
+    "homeGlow": "#3d59961c",
+    "border": "#4a516c30",
+    "borderStrong": "#4a516c5e",
+    "cardBorder": "#36467526",
+    "cardBorderStrong": "#36467552",
+    "link": "#23498c",
+    "success": "#1f6647",
+    "warning": "#8c4c0f",
+    "error": "#9c3048"
+  },
+  "syntax": {
+    "comment": "#595f75",
+    "punctuation": "#464d68",
+    "property": "#244787",
+    "deleted": "#9c3048",
+    "inserted": "#1f6647",
+    "tag": "#70367d",
+    "constant": "#8c4c0f",
+    "number": "#8c480a",
+    "string": "#1f6346",
+    "attrName": "#2b427d",
+    "builtin": "#1d587d",
+    "operator": "#343f63",
+    "variable": "#1b2645",
+    "attrValue": "#734e1c",
+    "keyword": "#70367d",
+    "function": "#23498c",
+    "className": "#874d12",
+    "regex": "#8f3458"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/braille-stars-day.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/braille-stars-day.svg",
+      "rendering": "auto",
+      "opacity": 0.48
+    },
+    "chatColumn": {
+      "src": "assets/col-braille-stars-day.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

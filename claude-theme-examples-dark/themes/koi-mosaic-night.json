@@ -1,0 +1,62 @@
+{
+  "id": "koi-mosaic-night",
+  "label": "Koi Mosaic",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0b2421",
+    "foreground": "#e8f3ee",
+    "primary": "#f2784b",
+    "primaryForeground": "#1c0b06",
+    "codeForeground": "#c6e6dc",
+    "sidebar": "#071a18cc",
+    "sidebarStrong": "#071a18ec",
+    "card": "#11332fcc",
+    "cardStrong": "#16403bec",
+    "homeGlow": "#74d6b52e",
+    "border": "#4fa89855",
+    "borderStrong": "#8fd6c488",
+    "cardBorder": "#5ec4ad55",
+    "cardBorderStrong": "#9ce6d499",
+    "link": "#7be3c8",
+    "success": "#74e0a8",
+    "warning": "#f2cc74",
+    "error": "#f58a7e"
+  },
+  "syntax": {
+    "comment": "#84ada6",
+    "punctuation": "#a4c6be",
+    "property": "#7ce0cc",
+    "deleted": "#f58a7e",
+    "inserted": "#74e0a8",
+    "tag": "#ff9e78",
+    "constant": "#f2cc74",
+    "number": "#f5b878",
+    "string": "#8de4b6",
+    "attrName": "#96dcd0",
+    "builtin": "#6ed6cc",
+    "operator": "#aed0c8",
+    "variable": "#e8f3ee",
+    "attrValue": "#8de4b6",
+    "keyword": "#ff946e",
+    "function": "#82e4e8",
+    "className": "#f0d494",
+    "regex": "#f2a4b6"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/koi-mosaic-night.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/koi-mosaic-night.svg",
+      "rendering": "auto",
+      "opacity": 0.44
+    },
+    "chatColumn": {
+      "src": "assets/col-koi-mosaic-night.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

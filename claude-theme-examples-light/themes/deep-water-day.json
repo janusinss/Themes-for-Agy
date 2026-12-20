@@ -1,0 +1,62 @@
+{
+  "id": "deep-water-day",
+  "label": "Deep Water",
+  "mode": "light",
+  "seeds": {
+    "background": "#dff3f7",
+    "foreground": "#092a36",
+    "primary": "#0b6175",
+    "primaryForeground": "#f0fcff",
+    "codeForeground": "#0d4354",
+    "sidebar": "#cfeaf0cc",
+    "sidebarStrong": "#c5e4ecf0",
+    "card": "#f0fafcd9",
+    "cardStrong": "#f6fdfff2",
+    "homeGlow": "#84d9e845",
+    "border": "#0b526629",
+    "borderStrong": "#0b52664a",
+    "cardBorder": "#0c5e7324",
+    "cardBorderStrong": "#0c5e7345",
+    "link": "#075a78",
+    "success": "#146645",
+    "warning": "#825200",
+    "error": "#a62b44"
+  },
+  "syntax": {
+    "comment": "#406572",
+    "punctuation": "#244856",
+    "property": "#0a5772",
+    "deleted": "#a62b44",
+    "inserted": "#146645",
+    "tag": "#9e314e",
+    "constant": "#7c4b00",
+    "number": "#874700",
+    "string": "#146446",
+    "attrName": "#0c5c72",
+    "builtin": "#0b5975",
+    "operator": "#255260",
+    "variable": "#092a36",
+    "attrValue": "#16664a",
+    "keyword": "#8f2854",
+    "function": "#065380",
+    "className": "#784e00",
+    "regex": "#9e3d28"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/deep-water-day.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/deep-water-day.svg",
+      "rendering": "auto",
+      "opacity": 0.42
+    },
+    "chatColumn": {
+      "src": "assets/col-deep-water-day.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

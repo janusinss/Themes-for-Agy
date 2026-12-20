@@ -1,0 +1,62 @@
+{
+  "id": "ripple-tank-night",
+  "label": "Ripple Tank",
+  "mode": "dark",
+  "seeds": {
+    "background": "#112E34",
+    "foreground": "#ECF6F4",
+    "primary": "#6FE0D2",
+    "primaryForeground": "#0D2429",
+    "codeForeground": "#88E5DA",
+    "sidebar": "#0B2126",
+    "sidebarStrong": "#07171B",
+    "card": "#193D45",
+    "cardStrong": "#224D57",
+    "homeGlow": "#52C7B82E",
+    "border": "#6FE0D224",
+    "borderStrong": "#6FE0D24A",
+    "cardBorder": "#F5846F38",
+    "cardBorderStrong": "#6FE0D25E",
+    "link": "#6FE0D2",
+    "success": "#82E6BC",
+    "warning": "#F7CE7D",
+    "error": "#FFA8A3"
+  },
+  "syntax": {
+    "comment": "#9EC0C5",
+    "punctuation": "#C5D0D8",
+    "property": "#89D6DF",
+    "deleted": "#FF9B9B",
+    "inserted": "#7EE7C2",
+    "tag": "#FFA8C5",
+    "constant": "#F4C27D",
+    "number": "#F4C27D",
+    "string": "#9AE6B4",
+    "attrName": "#8CD6FF",
+    "builtin": "#CBB6FF",
+    "operator": "#C8D3DC",
+    "variable": "#ECF6F4",
+    "attrValue": "#9AE6B4",
+    "keyword": "#FF9E8A",
+    "function": "#7CCBFF",
+    "className": "#D8BFFF",
+    "regex": "#F3A9D8"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/ripple-tank-night.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/ripple-tank-night.svg",
+      "rendering": "auto",
+      "opacity": 0.46
+    },
+    "chatColumn": {
+      "src": "assets/col-ripple-tank-night.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

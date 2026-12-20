@@ -1,0 +1,62 @@
+{
+  "id": "duck-pond-night",
+  "label": "Duck Pond",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0F2433",
+    "foreground": "#EEF4F0",
+    "primary": "#F5C451",
+    "primaryForeground": "#13212D",
+    "codeForeground": "#88DDD4",
+    "sidebar": "#0A1B27",
+    "sidebarStrong": "#07131C",
+    "card": "#173245",
+    "cardStrong": "#1F4159",
+    "homeGlow": "#F5C4512C",
+    "border": "#88DDD424",
+    "borderStrong": "#88DDD448",
+    "cardBorder": "#F5C45136",
+    "cardBorderStrong": "#F5C4515C",
+    "link": "#88DDD4",
+    "success": "#7BE3B8",
+    "warning": "#F5C451",
+    "error": "#FFA2A2"
+  },
+  "syntax": {
+    "comment": "#9CBAC4",
+    "punctuation": "#C5D0D8",
+    "property": "#89D6DF",
+    "deleted": "#FF9B9B",
+    "inserted": "#7EE7C2",
+    "tag": "#FFA8C5",
+    "constant": "#F4C27D",
+    "number": "#F4C27D",
+    "string": "#9AE6B4",
+    "attrName": "#8CD6FF",
+    "builtin": "#CBB6FF",
+    "operator": "#C8D3DC",
+    "variable": "#EEF4F0",
+    "attrValue": "#9AE6B4",
+    "keyword": "#F5C451",
+    "function": "#7CCBFF",
+    "className": "#D8BFFF",
+    "regex": "#F3A9D8"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/duck-pond-night.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/duck-pond-night.svg",
+      "rendering": "auto",
+      "opacity": 0.46
+    },
+    "chatColumn": {
+      "src": "assets/col-duck-pond-night.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

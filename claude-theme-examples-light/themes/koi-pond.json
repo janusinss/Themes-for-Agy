@@ -1,0 +1,62 @@
+{
+  "id": "koi-pond",
+  "label": "Koi Pond",
+  "mode": "light",
+  "seeds": {
+    "background": "#D7E4E0",
+    "foreground": "#132321",
+    "primary": "#A63D24",
+    "primaryForeground": "#FFF9F6",
+    "codeForeground": "#0D4E4B",
+    "sidebar": "#C8D8D3",
+    "sidebarStrong": "#BACCC6",
+    "card": "#EEF4F2",
+    "cardStrong": "#FFFFFF",
+    "homeGlow": "#E06A4B30",
+    "border": "#13232126",
+    "borderStrong": "#13232148",
+    "cardBorder": "#175F5B32",
+    "cardBorderStrong": "#175F5B56",
+    "link": "#0D4E4B",
+    "success": "#14593C",
+    "warning": "#784006",
+    "error": "#982332"
+  },
+  "syntax": {
+    "comment": "#3C504C",
+    "punctuation": "#33424B",
+    "property": "#0C5564",
+    "deleted": "#992534",
+    "inserted": "#155D3F",
+    "tag": "#8F324F",
+    "constant": "#7D4306",
+    "number": "#7D4306",
+    "string": "#185A3A",
+    "attrName": "#0C5564",
+    "builtin": "#503982",
+    "operator": "#33424B",
+    "variable": "#132321",
+    "attrValue": "#185A3A",
+    "keyword": "#9C3720",
+    "function": "#114B7B",
+    "className": "#503982",
+    "regex": "#822D5E"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/koi-pond.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/koi-pond.svg",
+      "rendering": "auto",
+      "opacity": 0.38
+    },
+    "chatColumn": {
+      "src": "assets/col-koi-pond.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

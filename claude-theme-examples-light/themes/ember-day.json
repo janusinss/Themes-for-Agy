@@ -1,0 +1,62 @@
+{
+  "id": "ember-day",
+  "label": "Ember",
+  "mode": "light",
+  "seeds": {
+    "background": "#fbf2eb",
+    "foreground": "#2e1710",
+    "primary": "#a33f18",
+    "primaryForeground": "#fff7f2",
+    "codeForeground": "#57281a",
+    "sidebar": "#f4e6dbcc",
+    "sidebarStrong": "#eedccff0",
+    "card": "#fffaf5d9",
+    "cardStrong": "#fffdfaf2",
+    "homeGlow": "#ee905238",
+    "border": "#7d3d2426",
+    "borderStrong": "#7d3d2445",
+    "cardBorder": "#a34f2a24",
+    "cardBorderStrong": "#a34f2a42",
+    "link": "#9c3e1a",
+    "success": "#24663b",
+    "warning": "#874e00",
+    "error": "#a8242e"
+  },
+  "syntax": {
+    "comment": "#7a5346",
+    "punctuation": "#5c3b30",
+    "property": "#8f3f1e",
+    "deleted": "#a8242e",
+    "inserted": "#24663b",
+    "tag": "#a33b18",
+    "constant": "#854b04",
+    "number": "#994210",
+    "string": "#33632f",
+    "attrName": "#8c4420",
+    "builtin": "#963c24",
+    "operator": "#664034",
+    "variable": "#2e1710",
+    "attrValue": "#366432",
+    "keyword": "#9e2d24",
+    "function": "#1f567d",
+    "className": "#874c0c",
+    "regex": "#962e4d"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/ember-day.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/ember-day.svg",
+      "rendering": "auto",
+      "opacity": 0.42
+    },
+    "chatColumn": {
+      "src": "assets/col-ember-day.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}
