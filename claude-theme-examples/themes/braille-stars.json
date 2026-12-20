@@ -1,0 +1,62 @@
+{
+  "id": "braille-stars",
+  "label": "Braille Stars",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0a112a",
+    "foreground": "#e4e9fa",
+    "primary": "#acb9f5",
+    "primaryForeground": "#080d26",
+    "codeForeground": "#d3daf5",
+    "sidebar": "#070c21",
+    "sidebarStrong": "#050919",
+    "card": "#101a3ecc",
+    "cardStrong": "#15214ce6",
+    "homeGlow": "#7489d740",
+    "border": "#394b8e66",
+    "borderStrong": "#7489d799",
+    "cardBorder": "#394b8e77",
+    "cardBorderStrong": "#acb9f588",
+    "link": "#9cb4ff",
+    "success": "#7de2b8",
+    "warning": "#f3d2a8",
+    "error": "#f592a5"
+  },
+  "syntax": {
+    "comment": "#8c9cd4",
+    "punctuation": "#9aa8d9",
+    "property": "#9cb4ff",
+    "deleted": "#f592a5",
+    "inserted": "#7de2b8",
+    "tag": "#c99ee0",
+    "constant": "#f3d2a8",
+    "number": "#f3c794",
+    "string": "#9de3c5",
+    "attrName": "#acb9f5",
+    "builtin": "#8fd0f5",
+    "operator": "#d3daf5",
+    "variable": "#e4e9fa",
+    "attrValue": "#e9d3ad",
+    "keyword": "#c99ee0",
+    "function": "#8fb2ff",
+    "className": "#f3d2a8",
+    "regex": "#f0b4c8"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/braille-stars.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/braille-stars.svg",
+      "rendering": "auto",
+      "opacity": 0.48
+    },
+    "chatColumn": {
+      "src": "assets/col-braille-stars.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

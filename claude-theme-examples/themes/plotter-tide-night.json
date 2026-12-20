@@ -1,0 +1,62 @@
+{
+  "id": "plotter-tide-night",
+  "label": "Plotter Tide",
+  "mode": "dark",
+  "seeds": {
+    "background": "#141a27",
+    "foreground": "#dce3f2",
+    "primary": "#e98a5e",
+    "primaryForeground": "#141a27",
+    "codeForeground": "#bccbe8",
+    "sidebar": "#101520cc",
+    "sidebarStrong": "#0c1019eb",
+    "card": "#1c2333e0",
+    "cardStrong": "#232c40f2",
+    "homeGlow": "#e98a5e24",
+    "border": "#aab6d02e",
+    "borderStrong": "#aab6d05e",
+    "cardBorder": "#aab6d026",
+    "cardBorderStrong": "#aab6d04f",
+    "link": "#8fb5ec",
+    "success": "#79cca4",
+    "warning": "#f0b672",
+    "error": "#f28879"
+  },
+  "syntax": {
+    "comment": "#8492b0",
+    "punctuation": "#a8b4ce",
+    "property": "#eda07a",
+    "deleted": "#f28879",
+    "inserted": "#79cca4",
+    "tag": "#e98a5e",
+    "constant": "#f0b672",
+    "number": "#f0b672",
+    "string": "#89d4ae",
+    "attrName": "#c2a8eb",
+    "builtin": "#7bc4d8",
+    "operator": "#b0bdd6",
+    "variable": "#dce3f2",
+    "attrValue": "#89d4ae",
+    "keyword": "#8fb5ec",
+    "function": "#eda07a",
+    "className": "#cdb2f0",
+    "regex": "#e8a58c"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/plotter-tide-night.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/plotter-tide-night.svg",
+      "rendering": "auto",
+      "opacity": 0.46
+    },
+    "chatColumn": {
+      "src": "assets/col-plotter-tide-night.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

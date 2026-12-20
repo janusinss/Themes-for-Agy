@@ -1,0 +1,62 @@
+{
+  "id": "sea-sparkle-night",
+  "label": "Sea Sparkle",
+  "mode": "dark",
+  "seeds": {
+    "background": "#090E1C",
+    "foreground": "#ECF7F4",
+    "primary": "#96F5D6",
+    "primaryForeground": "#09181A",
+    "codeForeground": "#88E9EC",
+    "sidebar": "#060A14",
+    "sidebarStrong": "#04060D",
+    "card": "#131C33",
+    "cardStrong": "#1B2846",
+    "homeGlow": "#96F5D62C",
+    "border": "#96F5D624",
+    "borderStrong": "#96F5D648",
+    "cardBorder": "#96F5D636",
+    "cardBorderStrong": "#96F5D65C",
+    "link": "#96F5D6",
+    "success": "#8EF5CE",
+    "warning": "#F5CF80",
+    "error": "#FFA2B0"
+  },
+  "syntax": {
+    "comment": "#90A5BA",
+    "punctuation": "#C5D0D8",
+    "property": "#89D6DF",
+    "deleted": "#FF9B9B",
+    "inserted": "#7EE7C2",
+    "tag": "#FFA8C5",
+    "constant": "#F4C27D",
+    "number": "#F4C27D",
+    "string": "#9AE6B4",
+    "attrName": "#8CD6FF",
+    "builtin": "#CBB6FF",
+    "operator": "#C8D3DC",
+    "variable": "#ECF7F4",
+    "attrValue": "#9AE6B4",
+    "keyword": "#96F5D6",
+    "function": "#7CCBFF",
+    "className": "#D8BFFF",
+    "regex": "#F3A9D8"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/sea-sparkle-night.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/sea-sparkle-night.svg",
+      "rendering": "auto",
+      "opacity": 0.46
+    },
+    "chatColumn": {
+      "src": "assets/col-sea-sparkle-night.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "star-chart-night",
+  "label": "Star Chart",
+  "mode": "dark",
+  "seeds": {
+    "background": "#101B30",
+    "foreground": "#F3EEDF",
+    "primary": "#ECD29C",
+    "primaryForeground": "#101B30",
+    "codeForeground": "#96C7F7",
+    "sidebar": "#0A1221",
+    "sidebarStrong": "#060B15",
+    "card": "#192947",
+    "cardStrong": "#23375E",
+    "homeGlow": "#ECD29C28",
+    "border": "#96B5E826",
+    "borderStrong": "#96B5E84A",
+    "cardBorder": "#ECD29C36",
+    "cardBorderStrong": "#ECD29C5C",
+    "link": "#9AC6F7",
+    "success": "#83E3B8",
+    "warning": "#ECD29C",
+    "error": "#FFA2A8"
+  },
+  "syntax": {
+    "comment": "#98AECA",
+    "punctuation": "#C5D0D8",
+    "property": "#89D6DF",
+    "deleted": "#FF9B9B",
+    "inserted": "#7EE7C2",
+    "tag": "#FFA8C5",
+    "constant": "#F4C27D",
+    "number": "#F4C27D",
+    "string": "#9AE6B4",
+    "attrName": "#8CD6FF",
+    "builtin": "#CBB6FF",
+    "operator": "#C8D3DC",
+    "variable": "#F3EEDF",
+    "attrValue": "#9AE6B4",
+    "keyword": "#ECD29C",
+    "function": "#7CCBFF",
+    "className": "#D8BFFF",
+    "regex": "#F3A9D8"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/star-chart-night.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/star-chart-night.svg",
+      "rendering": "auto",
+      "opacity": 0.48
+    },
+    "chatColumn": {
+      "src": "assets/col-star-chart-night.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

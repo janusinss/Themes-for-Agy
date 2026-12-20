@@ -1,0 +1,62 @@
+{
+  "id": "honu-lagoon",
+  "label": "Honu Lagoon",
+  "mode": "light",
+  "seeds": {
+    "background": "#eaf9fc",
+    "foreground": "#0c2c38",
+    "primary": "#0a6c87",
+    "primaryForeground": "#f4feff",
+    "codeForeground": "#114456",
+    "sidebar": "#ddf4f9cc",
+    "sidebarStrong": "#d5f0f6f0",
+    "card": "#f5fdffd9",
+    "cardStrong": "#f8fefff2",
+    "homeGlow": "#79d4e055",
+    "border": "#0c4f6326",
+    "borderStrong": "#0c4f6342",
+    "cardBorder": "#0f6a7d22",
+    "cardBorderStrong": "#0f6a7d3d",
+    "link": "#076182",
+    "success": "#156947",
+    "warning": "#875700",
+    "error": "#ad2d49"
+  },
+  "syntax": {
+    "comment": "#466a78",
+    "punctuation": "#2a4d5b",
+    "property": "#0b5d7a",
+    "deleted": "#ad2d49",
+    "inserted": "#156947",
+    "tag": "#a63352",
+    "constant": "#7c4d00",
+    "number": "#8c4b00",
+    "string": "#166848",
+    "attrName": "#0f6178",
+    "builtin": "#0d5e7a",
+    "operator": "#2b5968",
+    "variable": "#0c2c38",
+    "attrValue": "#18694b",
+    "keyword": "#9c2d58",
+    "function": "#075888",
+    "className": "#7e5200",
+    "regex": "#a64129"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/honu-lagoon.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/honu-lagoon.svg",
+      "rendering": "auto",
+      "opacity": 0.4
+    },
+    "chatColumn": {
+      "src": "assets/col-honu-lagoon.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

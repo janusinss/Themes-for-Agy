@@ -1,0 +1,62 @@
+{
+  "id": "paper-garden-kraft",
+  "label": "Paper Garden",
+  "mode": "dark",
+  "seeds": {
+    "background": "#24211d",
+    "foreground": "#f1eadb",
+    "primary": "#e4846a",
+    "primaryForeground": "#211411",
+    "codeForeground": "#dce6c8",
+    "sidebar": "#292621d4",
+    "sidebarStrong": "#2e2b26f0",
+    "card": "#2e2b26d9",
+    "cardStrong": "#35312bf0",
+    "homeGlow": "#c9604a33",
+    "border": "#f3ecd921",
+    "borderStrong": "#f3ecd93b",
+    "cardBorder": "#b8ad8c26",
+    "cardBorderStrong": "#b8ad8c42",
+    "link": "#f09c84",
+    "success": "#a6cb8c",
+    "warning": "#e8be78",
+    "error": "#f28b79"
+  },
+  "syntax": {
+    "comment": "#a39a85",
+    "punctuation": "#cdc3ad",
+    "property": "#a9cc91",
+    "deleted": "#f28b79",
+    "inserted": "#a6cb8c",
+    "tag": "#ee947b",
+    "constant": "#e8be78",
+    "number": "#e6b66f",
+    "string": "#b1d198",
+    "attrName": "#c2d8a8",
+    "builtin": "#8dc9bc",
+    "operator": "#dfd2b8",
+    "variable": "#f1eadb",
+    "attrValue": "#bad6a2",
+    "keyword": "#f0957d",
+    "function": "#9ad1c4",
+    "className": "#ecd08c",
+    "regex": "#eea482"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/paper-garden-kraft.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/paper-garden-kraft.svg",
+      "rendering": "auto",
+      "opacity": 0.45
+    },
+    "chatColumn": {
+      "src": "assets/col-paper-garden-kraft.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

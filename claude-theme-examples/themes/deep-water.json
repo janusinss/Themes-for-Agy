@@ -1,0 +1,62 @@
+{
+  "id": "deep-water",
+  "label": "Deep Water",
+  "mode": "dark",
+  "seeds": {
+    "background": "#062432",
+    "foreground": "#e3f6fa",
+    "primary": "#58d1e2",
+    "primaryForeground": "#041b26",
+    "codeForeground": "#b8e9f2",
+    "sidebar": "#041a26cc",
+    "sidebarStrong": "#041a26eb",
+    "card": "#0b3244cc",
+    "cardStrong": "#0e3b50eb",
+    "homeGlow": "#0f6f8640",
+    "border": "#4faec255",
+    "borderStrong": "#8fd9e688",
+    "cardBorder": "#5ec1d466",
+    "cardBorderStrong": "#9fe9f599",
+    "link": "#7ce3f2",
+    "success": "#6edfb4",
+    "warning": "#f0c878",
+    "error": "#f08c8c"
+  },
+  "syntax": {
+    "comment": "#79aab8",
+    "punctuation": "#9ac8d6",
+    "property": "#8ce2ef",
+    "deleted": "#f08c8c",
+    "inserted": "#6edfb4",
+    "tag": "#7ed2f2",
+    "constant": "#f0c878",
+    "number": "#f2cf8a",
+    "string": "#8de6c5",
+    "attrName": "#9fe9f5",
+    "builtin": "#6ad3e6",
+    "operator": "#a4d4e0",
+    "variable": "#e3f6fa",
+    "attrValue": "#8de6c5",
+    "keyword": "#78c8f5",
+    "function": "#a4ecff",
+    "className": "#b8e4f5",
+    "regex": "#b5bcf0"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/deep-water.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/deep-water.svg",
+      "rendering": "auto",
+      "opacity": 0.4
+    },
+    "chatColumn": {
+      "src": "assets/col-deep-water.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "night-reef",
+  "label": "Night Reef",
+  "mode": "dark",
+  "seeds": {
+    "background": "#070f24",
+    "foreground": "#e4f1ff",
+    "primary": "#4fe6cf",
+    "primaryForeground": "#041a1e",
+    "codeForeground": "#bfeaff",
+    "sidebar": "#0a1430d9",
+    "sidebarStrong": "#0d193af2",
+    "card": "#0f1d3ed9",
+    "cardStrong": "#14244bf2",
+    "homeGlow": "#4fe6cf33",
+    "border": "#8fb4ff26",
+    "borderStrong": "#8fb4ff44",
+    "cardBorder": "#4fe6cf26",
+    "cardBorderStrong": "#4fe6cf45",
+    "link": "#63ecd7",
+    "success": "#5ee5b8",
+    "warning": "#ebb46a",
+    "error": "#ff8ea1"
+  },
+  "syntax": {
+    "comment": "#7e9bc2",
+    "punctuation": "#aec5e4",
+    "property": "#6be8d6",
+    "deleted": "#ff8ea1",
+    "inserted": "#5ee5b8",
+    "tag": "#ff99ab",
+    "constant": "#ebb46a",
+    "number": "#f0bf78",
+    "string": "#7cebb8",
+    "attrName": "#8cdbe8",
+    "builtin": "#aab8ff",
+    "operator": "#98e0e8",
+    "variable": "#e4f1ff",
+    "attrValue": "#88e8c6",
+    "keyword": "#b2a8ff",
+    "function": "#5ce5f0",
+    "className": "#f0cb84",
+    "regex": "#f5a68e"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/night-reef.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/night-reef.svg",
+      "rendering": "auto",
+      "opacity": 0.42
+    },
+    "chatColumn": {
+      "src": "assets/col-night-reef.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

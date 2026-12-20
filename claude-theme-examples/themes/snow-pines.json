@@ -1,0 +1,62 @@
+{
+  "id": "snow-pines",
+  "label": "Snow Pines",
+  "mode": "dark",
+  "seeds": {
+    "background": "#14143a",
+    "foreground": "#e8eeff",
+    "primary": "#f0a040",
+    "primaryForeground": "#181224",
+    "codeForeground": "#cad8f6",
+    "sidebar": "#101030cc",
+    "sidebarStrong": "#101030eb",
+    "card": "#1d1d4bcc",
+    "cardStrong": "#222255eb",
+    "homeGlow": "#a8607a3d",
+    "border": "#5a5c9455",
+    "borderStrong": "#8a8ebe88",
+    "cardBorder": "#6c70a666",
+    "cardBorderStrong": "#9aa0cf99",
+    "link": "#88c6d8",
+    "success": "#7ec9b8",
+    "warning": "#f2b45a",
+    "error": "#e589a2"
+  },
+  "syntax": {
+    "comment": "#8c92c4",
+    "punctuation": "#a9b2de",
+    "property": "#8ecad2",
+    "deleted": "#e589a2",
+    "inserted": "#7ec9b8",
+    "tag": "#e095ab",
+    "constant": "#f2b45a",
+    "number": "#f4ba6d",
+    "string": "#9fd3c4",
+    "attrName": "#9ec2ea",
+    "builtin": "#82bcd0",
+    "operator": "#b8c0e8",
+    "variable": "#e8eeff",
+    "attrValue": "#9fd3c4",
+    "keyword": "#e39cb4",
+    "function": "#f0b464",
+    "className": "#b4c8f5",
+    "regex": "#c6a4e2"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/snow-pines.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/snow-pines.svg",
+      "rendering": "auto",
+      "opacity": 0.42
+    },
+    "chatColumn": {
+      "src": "assets/col-snow-pines.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

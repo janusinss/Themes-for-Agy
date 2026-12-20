@@ -1,0 +1,62 @@
+{
+  "id": "teletext-clouds",
+  "label": "Block Clouds",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0c1538",
+    "foreground": "#e4ebff",
+    "primary": "#4cc4d8",
+    "primaryForeground": "#08102b",
+    "codeForeground": "#9af0f8",
+    "sidebar": "#09102d",
+    "sidebarStrong": "#070c22",
+    "card": "#132052cc",
+    "cardStrong": "#192966e6",
+    "homeGlow": "#4cc4d83d",
+    "border": "#3346dc66",
+    "borderStrong": "#4cc4d888",
+    "cardBorder": "#3346dc77",
+    "cardBorderStrong": "#9af0f877",
+    "link": "#72dff2",
+    "success": "#73e6a8",
+    "warning": "#f0cf52",
+    "error": "#f58db8"
+  },
+  "syntax": {
+    "comment": "#8fa0df",
+    "punctuation": "#a5b5eb",
+    "property": "#7ce0f0",
+    "deleted": "#f58db8",
+    "inserted": "#73e6a8",
+    "tag": "#e894c0",
+    "constant": "#f0cf52",
+    "number": "#f0cf52",
+    "string": "#9af0f8",
+    "attrName": "#b8c7ff",
+    "builtin": "#75d9ff",
+    "operator": "#cfd8ff",
+    "variable": "#e4ebff",
+    "attrValue": "#a3f2cf",
+    "keyword": "#f29bc8",
+    "function": "#6fd8f2",
+    "className": "#f5dc78",
+    "regex": "#f2b279"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/teletext-clouds.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/teletext-clouds.svg",
+      "rendering": "auto",
+      "opacity": 0.42
+    },
+    "chatColumn": {
+      "src": "assets/col-teletext-clouds.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

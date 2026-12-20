@@ -1,0 +1,62 @@
+{
+  "id": "dither-dunes-night",
+  "label": "Dither Dunes",
+  "mode": "dark",
+  "seeds": {
+    "background": "#1c1712",
+    "foreground": "#f0e6d2",
+    "primary": "#df7252",
+    "primaryForeground": "#1a110c",
+    "codeForeground": "#e6d4b2",
+    "sidebar": "#15110dcc",
+    "sidebarStrong": "#15110deb",
+    "card": "#261f18cc",
+    "cardStrong": "#2b231beb",
+    "homeGlow": "#c8573a38",
+    "border": "#6b5c4755",
+    "borderStrong": "#98846288",
+    "cardBorder": "#6b5c4766",
+    "cardBorderStrong": "#98846299",
+    "link": "#e8926e",
+    "success": "#9ec18c",
+    "warning": "#e0b36b",
+    "error": "#e87f72"
+  },
+  "syntax": {
+    "comment": "#9c8d77",
+    "punctuation": "#b8a890",
+    "property": "#d9b98c",
+    "deleted": "#e87f72",
+    "inserted": "#9ec18c",
+    "tag": "#e27f60",
+    "constant": "#e0b36b",
+    "number": "#e5a36e",
+    "string": "#b5c48c",
+    "attrName": "#d9b98c",
+    "builtin": "#d49b72",
+    "operator": "#c4ad90",
+    "variable": "#f0e6d2",
+    "attrValue": "#b5c48c",
+    "keyword": "#e88b68",
+    "function": "#e4be7a",
+    "className": "#d4b07e",
+    "regex": "#c9a88e"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/dither-dunes-night.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/dither-dunes-night.svg",
+      "rendering": "auto",
+      "opacity": 0.42
+    },
+    "chatColumn": {
+      "src": "assets/col-dither-dunes-night.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

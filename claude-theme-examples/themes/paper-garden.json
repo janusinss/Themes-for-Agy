@@ -1,0 +1,62 @@
+{
+  "id": "paper-garden",
+  "label": "Paper Garden",
+  "mode": "light",
+  "seeds": {
+    "background": "#f8f3e9",
+    "foreground": "#2a261e",
+    "primary": "#b3422b",
+    "primaryForeground": "#fffaf5",
+    "codeForeground": "#3b4c30",
+    "sidebar": "#eee7d6cc",
+    "sidebarStrong": "#e8dfd0f0",
+    "card": "#fdfaf3d9",
+    "cardStrong": "#fefcf7f2",
+    "homeGlow": "#dc654938",
+    "border": "#5c4a2626",
+    "borderStrong": "#5c4a2645",
+    "cardBorder": "#6f8a5c28",
+    "cardBorderStrong": "#6f8a5c45",
+    "link": "#3d6338",
+    "success": "#38642d",
+    "warning": "#87510a",
+    "error": "#a83422"
+  },
+  "syntax": {
+    "comment": "#666353",
+    "punctuation": "#4f483b",
+    "property": "#3f5f35",
+    "deleted": "#a83422",
+    "inserted": "#38642d",
+    "tag": "#a63c27",
+    "constant": "#824315",
+    "number": "#884718",
+    "string": "#39612f",
+    "attrName": "#496335",
+    "builtin": "#2f5d5e",
+    "operator": "#5e503d",
+    "variable": "#2a261e",
+    "attrValue": "#3c6632",
+    "keyword": "#9c3624",
+    "function": "#2b5b5c",
+    "className": "#7d4d11",
+    "regex": "#9a3e28"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/paper-garden.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/paper-garden.svg",
+      "rendering": "auto",
+      "opacity": 0.42
+    },
+    "chatColumn": {
+      "src": "assets/col-paper-garden.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

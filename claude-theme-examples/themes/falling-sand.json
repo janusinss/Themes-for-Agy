@@ -1,0 +1,62 @@
+{
+  "id": "falling-sand",
+  "label": "Falling Sand",
+  "mode": "light",
+  "seeds": {
+    "background": "#F5EBD6",
+    "foreground": "#2B1E14",
+    "primary": "#934A19",
+    "primaryForeground": "#FFF9F0",
+    "codeForeground": "#733A14",
+    "sidebar": "#EBDEC3",
+    "sidebarStrong": "#DFCFAF",
+    "card": "#FCF6EA",
+    "cardStrong": "#FFFFFF",
+    "homeGlow": "#C9854434",
+    "border": "#2B1E1422",
+    "borderStrong": "#2B1E1442",
+    "cardBorder": "#934A1930",
+    "cardBorderStrong": "#934A1952",
+    "link": "#7C3F17",
+    "success": "#1C6344",
+    "warning": "#8A4B08",
+    "error": "#9E2A38"
+  },
+  "syntax": {
+    "comment": "#6A5645",
+    "punctuation": "#3B4A54",
+    "property": "#0E5E6F",
+    "deleted": "#A62B3A",
+    "inserted": "#176645",
+    "tag": "#9E3B59",
+    "constant": "#8A4B08",
+    "number": "#8A4B08",
+    "string": "#1E6642",
+    "attrName": "#0E5E6F",
+    "builtin": "#59418B",
+    "operator": "#3B4A54",
+    "variable": "#2B1E14",
+    "attrValue": "#1E6642",
+    "keyword": "#934A19",
+    "function": "#145388",
+    "className": "#5E3F8D",
+    "regex": "#8E3468"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/falling-sand.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/falling-sand.svg",
+      "rendering": "auto",
+      "opacity": 0.45
+    },
+    "chatColumn": {
+      "src": "assets/col-falling-sand.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "garden-beetles",
+  "label": "Garden Beetles",
+  "mode": "light",
+  "seeds": {
+    "background": "#ECE5D3",
+    "foreground": "#1E261C",
+    "primary": "#2C6B42",
+    "primaryForeground": "#F7FBF7",
+    "codeForeground": "#215936",
+    "sidebar": "#E1D9C4",
+    "sidebarStrong": "#D5CBB3",
+    "card": "#F7F3E9",
+    "cardStrong": "#FFFFFF",
+    "homeGlow": "#4B965F30",
+    "border": "#1E261C24",
+    "borderStrong": "#1E261C46",
+    "cardBorder": "#2C6B4230",
+    "cardBorderStrong": "#2C6B4254",
+    "link": "#215936",
+    "success": "#1C663F",
+    "warning": "#8A4B08",
+    "error": "#A62B3A"
+  },
+  "syntax": {
+    "comment": "#566052",
+    "punctuation": "#3B4A54",
+    "property": "#0E5E6F",
+    "deleted": "#A62B3A",
+    "inserted": "#176645",
+    "tag": "#9E3B59",
+    "constant": "#8A4B08",
+    "number": "#8A4B08",
+    "string": "#1E6642",
+    "attrName": "#0E5E6F",
+    "builtin": "#59418B",
+    "operator": "#3B4A54",
+    "variable": "#1E261C",
+    "attrValue": "#1E6642",
+    "keyword": "#9E362C",
+    "function": "#145388",
+    "className": "#5E3F8D",
+    "regex": "#8E3468"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/garden-beetles.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/garden-beetles.svg",
+      "rendering": "auto",
+      "opacity": 0.4
+    },
+    "chatColumn": {
+      "src": "assets/col-garden-beetles.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

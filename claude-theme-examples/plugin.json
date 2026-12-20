@@ -1,0 +1,17 @@
+{
+  "name": "claude-theme-examples",
+  "displayName": "Theme Examples (29 Scenes)",
+  "description": "All 29 animated SVG scenes (12 Light, 17 Dark) from anthropics/claude-plugins-official/plugins/theme-examples with Home and Chat wallpapers. Includes a feathered frosted reading-column veil (chatColumn) that adapts automatically across Narrow, Default, Wide, and Fill Conversation Widths, plus GPU-composited performance optimizations.",
+  "version": "1.2.0",
+  "logo": "assets/logo.svg",
+  "homepage": "https://github.com/anthropics/claude-plugins-official/tree/73c8cf3ea7e296057b467990f2f5d61b4c922260/plugins/theme-examples",
+  "repository": "https://github.com/anthropics/claude-plugins-official",
+  "author": {
+    "name": "Anthropic (ported for Antigravity)"
+  },
+  "suggestedPrompts": [
+    "List all 29 presets grouped by Light and Dark mode",
+    "Adjust chat wallpaper opacity on Koi Pond or Honu Lagoon",
+    "Swap one of the 9 interactive-scene stills for its alternate Light/Dark mode"
+  ]
+}

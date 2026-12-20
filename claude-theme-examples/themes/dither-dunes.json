@@ -1,0 +1,62 @@
+{
+  "id": "dither-dunes",
+  "label": "Dither Dunes",
+  "mode": "light",
+  "seeds": {
+    "background": "#ece2cd",
+    "foreground": "#34291f",
+    "primary": "#a64026",
+    "primaryForeground": "#faf4e8",
+    "codeForeground": "#523d27",
+    "sidebar": "#e4d7becc",
+    "sidebarStrong": "#dbcbb0eb",
+    "card": "#f4ede0e0",
+    "cardStrong": "#f9f4eaf2",
+    "homeGlow": "#c8573a22",
+    "border": "#6f5d4930",
+    "borderStrong": "#6f5d4961",
+    "cardBorder": "#6f5d4926",
+    "cardBorderStrong": "#6f5d4952",
+    "link": "#245475",
+    "success": "#2e6142",
+    "warning": "#874d0d",
+    "error": "#a02f22"
+  },
+  "syntax": {
+    "comment": "#695b4c",
+    "punctuation": "#57483a",
+    "property": "#9e3b22",
+    "deleted": "#a02f22",
+    "inserted": "#2e6142",
+    "tag": "#a64026",
+    "constant": "#844b10",
+    "number": "#844b10",
+    "string": "#2e6142",
+    "attrName": "#6b3f6e",
+    "builtin": "#24586e",
+    "operator": "#5e4c3b",
+    "variable": "#34291f",
+    "attrValue": "#2e6142",
+    "keyword": "#245475",
+    "function": "#9e3b22",
+    "className": "#6b3f6e",
+    "regex": "#8b4129"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/dither-dunes.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/dither-dunes.svg",
+      "rendering": "auto",
+      "opacity": 0.45
+    },
+    "chatColumn": {
+      "src": "assets/col-dither-dunes.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}
