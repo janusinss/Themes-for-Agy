@@ -44,12 +44,12 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/duck-pond-night.svg",
+      "src": "assets/duck-pond-night.webp",
       "rendering": "auto",
       "opacity": 1
     },
     "chat": {
-      "src": "assets/duck-pond-night.svg",
+      "src": "assets/duck-pond-night.webp",
       "rendering": "auto",
       "opacity": 0.46
     },

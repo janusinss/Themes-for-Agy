@@ -44,12 +44,12 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/paper-garden.svg",
+      "src": "assets/paper-garden.webp",
       "rendering": "auto",
       "opacity": 1
     },
     "chat": {
-      "src": "assets/paper-garden.svg",
+      "src": "assets/paper-garden.webp",
       "rendering": "auto",
       "opacity": 0.42
     },

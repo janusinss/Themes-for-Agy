@@ -44,12 +44,12 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/deep-water.svg",
+      "src": "assets/deep-water.webp",
       "rendering": "auto",
       "opacity": 1
     },
     "chat": {
-      "src": "assets/deep-water.svg",
+      "src": "assets/deep-water.webp",
       "rendering": "auto",
       "opacity": 0.4
     },

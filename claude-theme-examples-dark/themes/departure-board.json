@@ -44,12 +44,12 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/departure-board.svg",
+      "src": "assets/departure-board.webp",
       "rendering": "auto",
       "opacity": 1
     },
     "chat": {
-      "src": "assets/departure-board.svg",
+      "src": "assets/departure-board.webp",
       "rendering": "auto",
       "opacity": 0.44
     },

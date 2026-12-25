@@ -44,12 +44,12 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/snow-pines-day.svg",
+      "src": "assets/snow-pines-day.webp",
       "rendering": "auto",
       "opacity": 1
     },
     "chat": {
-      "src": "assets/snow-pines-day.svg",
+      "src": "assets/snow-pines-day.webp",
       "rendering": "auto",
       "opacity": 0.44
     },

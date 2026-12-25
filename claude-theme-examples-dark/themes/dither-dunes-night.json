@@ -44,12 +44,12 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/dither-dunes-night.svg",
+      "src": "assets/dither-dunes-night.webp",
       "rendering": "auto",
       "opacity": 1
     },
     "chat": {
-      "src": "assets/dither-dunes-night.svg",
+      "src": "assets/dither-dunes-night.webp",
       "rendering": "auto",
       "opacity": 0.42
     },

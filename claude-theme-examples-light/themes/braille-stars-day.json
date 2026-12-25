@@ -44,12 +44,12 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/braille-stars-day.svg",
+      "src": "assets/braille-stars-day.webp",
       "rendering": "auto",
       "opacity": 1
     },
     "chat": {
-      "src": "assets/braille-stars-day.svg",
+      "src": "assets/braille-stars-day.webp",
       "rendering": "auto",
       "opacity": 0.48
     },

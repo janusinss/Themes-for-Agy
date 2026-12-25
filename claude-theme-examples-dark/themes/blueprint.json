@@ -44,12 +44,12 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/blueprint.svg",
+      "src": "assets/blueprint.webp",
       "rendering": "auto",
       "opacity": 1
     },
     "chat": {
-      "src": "assets/blueprint.svg",
+      "src": "assets/blueprint.webp",
       "rendering": "auto",
       "opacity": 0.38
     },

@@ -44,12 +44,12 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/koi-mosaic-night.svg",
+      "src": "assets/koi-mosaic-night.webp",
       "rendering": "auto",
       "opacity": 1
     },
     "chat": {
-      "src": "assets/koi-mosaic-night.svg",
+      "src": "assets/koi-mosaic-night.webp",
       "rendering": "auto",
       "opacity": 0.44
     },

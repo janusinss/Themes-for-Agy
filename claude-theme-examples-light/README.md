@@ -48,13 +48,13 @@ Light-mode half of the paired **50-theme** Antigravity port of [`anthropics/clau
 
 - **Zero-filter feathered veil:** Every theme wires `wallpapers.chatColumn` to `assets/col-<id>.svg` (`preserveAspectRatio="none"`, `viewBox="0 0 100 100"`, `<= 1.5 KiB`). Each veil uses a pure horizontal linear gradient tinted from a 50/50 mix of that theme's `background` and `card` tokens, ramping smoothly (`0 -> 0`, `1.8% -> 0.40`, `3.6% -> 0.72`, `5.2% -> 0.82`, `50% -> 0.80..0.86`, mirrored) with zero `feGaussianBlur` or `backdrop-filter` overhead. It adapts automatically across `Narrow`, `Default`, `Wide`, and `Fill` Conversation Widths.
 - **Tuning the veil:** Adjust the `stop-opacity` values in `assets/col-<id>.svg` to soften or deepen prose contrast behind chat messages, lower/raise `wallpapers.chat.opacity` in `themes/<id>.json` for wallpaper intensity, or remove `"chatColumn"` from a theme JSON for raw un-veiled wallpaper.
-- **Motion & accessibility:** All 25 scenes animate on GPU-composited `transform`/`opacity` paths inside secure `<img>` mode and honor `@media (prefers-reduced-motion: reduce)`.
+- **Format & accessibility:** Animated `.webp` wallpapers (`1280x800`, seamless loop) eliminate Blink SVGImage full-frame re-raster lag; note that OS `prefers-reduced-motion` does not pause raster WebP playback, and original animated SVG masters stay archived in `src-svgs-backup/`.
 
-## 144Hz Performance
+## Zero-Lag Animated WebP Performance
 
-- **GPU-composited layer grouping:** Duplicate-phase animated specks, ripples, stars, and drifting cloud layers are grouped into lean compositor `<g>` layers animating strictly `transform`/`opacity` (zero filter/backdrop-blur passes).
-- **Zero idle VRAM waste:** Targeted `will-change` hints apply only to active animated layers and reset to `will-change: auto` under `@media (prefers-reduced-motion: reduce)`.
-- **Lossless tightening:** Redundant shadow-only sub-animations and dead CSS rules are trimmed without altering SVG geometry, palettes, `viewBox`, or motion fidelity.
+- **Pre-rendered seamless loops:** All 25 Home and Chat wallpapers ship as `1280x800` cosine-crossfaded animated `.webp` files (`libwebp_anim`, `10 fps`, infinite seamless loop, `<= 4 MiB` each), removing continuous CPU/GPU SVGImage re-rasterization and filter compositing lag.
+- **Lightweight SVG reading veils:** Adaptive `chatColumn` veils stay tiny pure-gradient SVGs (`assets/col-<id>.svg`, `<= 1.5 KiB`) with zero `feGaussianBlur` or `backdrop-filter` passes.
+- **Archived SVG masters:** Original GPU-optimized animated SVG sources (with `@media (prefers-reduced-motion: reduce)`) are preserved read-only in `src-svgs-backup/light/`.
 
 ## Attribution & License
 

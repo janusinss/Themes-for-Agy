@@ -44,12 +44,12 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/night-reef-day.svg",
+      "src": "assets/night-reef-day.webp",
       "rendering": "auto",
       "opacity": 1
     },
     "chat": {
-      "src": "assets/night-reef-day.svg",
+      "src": "assets/night-reef-day.webp",
       "rendering": "auto",
       "opacity": 0.44
     },

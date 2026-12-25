@@ -44,12 +44,12 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/vector-range-day.svg",
+      "src": "assets/vector-range-day.webp",
       "rendering": "auto",
       "opacity": 1
     },
     "chat": {
-      "src": "assets/vector-range-day.svg",
+      "src": "assets/vector-range-day.webp",
       "rendering": "auto",
       "opacity": 0.42
     },

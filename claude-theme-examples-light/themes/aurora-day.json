@@ -44,12 +44,12 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/aurora-day.svg",
+      "src": "assets/aurora-day.webp",
       "rendering": "auto",
       "opacity": 1
     },
     "chat": {
-      "src": "assets/aurora-day.svg",
+      "src": "assets/aurora-day.webp",
       "rendering": "auto",
       "opacity": 0.44
     },

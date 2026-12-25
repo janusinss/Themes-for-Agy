@@ -44,12 +44,12 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/falling-sand-night.svg",
+      "src": "assets/falling-sand-night.webp",
       "rendering": "auto",
       "opacity": 1
     },
     "chat": {
-      "src": "assets/falling-sand-night.svg",
+      "src": "assets/falling-sand-night.webp",
       "rendering": "auto",
       "opacity": 0.45
     },

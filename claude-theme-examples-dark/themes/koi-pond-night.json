@@ -44,12 +44,12 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/koi-pond-night.svg",
+      "src": "assets/koi-pond-night.webp",
       "rendering": "auto",
       "opacity": 1
     },
     "chat": {
-      "src": "assets/koi-pond-night.svg",
+      "src": "assets/koi-pond-night.webp",
       "rendering": "auto",
       "opacity": 0.44
     },

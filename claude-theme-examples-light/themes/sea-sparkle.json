@@ -44,12 +44,12 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/sea-sparkle.svg",
+      "src": "assets/sea-sparkle.webp",
       "rendering": "auto",
       "opacity": 1
     },
     "chat": {
-      "src": "assets/sea-sparkle.svg",
+      "src": "assets/sea-sparkle.webp",
       "rendering": "auto",
       "opacity": 0.42
     },

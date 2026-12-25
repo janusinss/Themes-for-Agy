@@ -44,12 +44,12 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/semicolony.svg",
+      "src": "assets/semicolony.webp",
       "rendering": "auto",
       "opacity": 1
     },
     "chat": {
-      "src": "assets/semicolony.svg",
+      "src": "assets/semicolony.webp",
       "rendering": "auto",
       "opacity": 0.46
     },

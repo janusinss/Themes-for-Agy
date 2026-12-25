@@ -44,12 +44,12 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/garden-beetles.svg",
+      "src": "assets/garden-beetles.webp",
       "rendering": "auto",
       "opacity": 1
     },
     "chat": {
-      "src": "assets/garden-beetles.svg",
+      "src": "assets/garden-beetles.webp",
       "rendering": "auto",
       "opacity": 0.4
     },

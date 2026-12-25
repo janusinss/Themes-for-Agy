@@ -44,12 +44,12 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/ember-day.svg",
+      "src": "assets/ember-day.webp",
       "rendering": "auto",
       "opacity": 1
     },
     "chat": {
-      "src": "assets/ember-day.svg",
+      "src": "assets/ember-day.webp",
       "rendering": "auto",
       "opacity": 0.42
     },

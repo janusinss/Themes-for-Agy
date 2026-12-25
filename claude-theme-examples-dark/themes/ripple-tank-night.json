@@ -44,12 +44,12 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/ripple-tank-night.svg",
+      "src": "assets/ripple-tank-night.webp",
       "rendering": "auto",
       "opacity": 1
     },
     "chat": {
-      "src": "assets/ripple-tank-night.svg",
+      "src": "assets/ripple-tank-night.webp",
       "rendering": "auto",
       "opacity": 0.46
     },

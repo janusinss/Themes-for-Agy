@@ -48,10 +48,10 @@ git clone https://github.com/janusinss/Themes-for-Agy.git /tmp/Themes-for-Agy &&
 
 - **Stronger/softer middle blur:** edit `stop-opacity` in `assets/col-<theme-id>.svg` inside either plugin folder (or remove `"chatColumn"` from `themes/<theme-id>.json`).
 - **Sources:** 4 upstream animated pairs (`halftone-dawn/dusk`, `plotter-tide`, `dither-dunes`, `paper-garden`), 9 upstream `light-dark()` pairs (`duck-pond`, `falling-sand`, `field-lines`, `garden-beetles`, `koi-pond`, `ripple-tank`, `sea-sparkle`, `semicolony`, `star-chart`), and 12 bespoke alternate-mode twins (`honu-lagoon-night`, `koi-mosaic-night`, `night-reef-day`, `snow-pines-day`, `braille-stars-day`, `teletext-clouds-day`, `vector-range-day`, `departure-board-day`, `blueprint-day`, `deep-water-day`, `aurora-day`, `ember-day`).
-- **Motion:** all 50/50 SVGs animate in `<img>` mode and freeze cleanly under `prefers-reduced-motion: reduce`.
-- **144Hz Optimization (`v2.1.0`):** live animations cut `2,622 → 902` (`-65.6%`), avg `TaskDuration/frame` `12.16 → 4.97 ms` (median `0.70 ms`, below the `6.94 ms` 144Hz budget), raw SVGs `-128,396 B`.
+- **Motion & Zero-Lag Engine (`v3.0.0`):** all 50/50 scenes ship as seamless-looping animated `.webp` (`1280×800`, `10 fps`, `45.4–730.3 KiB` each), cutting avg main-thread cost **`5.76 → 0.45 ms/frame` (`12.9×` faster, max `0.97 ms/frame` — 7× below the `6.94 ms` 144 Hz budget)** and locking frame delivery (`p95`: `45.5 → 16.8 ms`). *(Note: OS `prefers-reduced-motion` does not pause raster WebP.)*
 
-![144Hz Performance Report](previews/perf-144-report.png)
+![Real Chrome Benchmark: SVG vs Animated WebP](previews/webp-vs-svg-perf.png)
+![v3.0.0 Sharpness Check](previews/webp-sharpness-check.png)
 
 </details>
 

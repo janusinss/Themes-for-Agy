@@ -44,12 +44,12 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/honu-lagoon-night.svg",
+      "src": "assets/honu-lagoon-night.webp",
       "rendering": "auto",
       "opacity": 1
     },
     "chat": {
-      "src": "assets/honu-lagoon-night.svg",
+      "src": "assets/honu-lagoon-night.webp",
       "rendering": "auto",
       "opacity": 0.44
     },

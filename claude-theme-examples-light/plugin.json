@@ -1,8 +1,8 @@
 {
   "name": "claude-theme-examples-light",
   "displayName": "Theme Examples — Light (25)",
-  "description": "All 25 Light-mode animated SVG themes (12 upstream + 3 upstream still.ts alternates + 10 bespoke Light twins) with Home and Chat wallpapers, adaptive feathered frosted chatColumn veils, and 144Hz GPU-composited layer optimization. Paired with claude-theme-examples-dark for complete 50/50 Light and Dark coverage.",
-  "version": "2.1.0",
+  "description": "All 25 Light-mode themes (12 upstream + 3 upstream still.ts alternates + 10 bespoke Light twins) with zero-lag seamless-looping animated WebP Home and Chat wallpapers and adaptive feathered frosted chatColumn veils. Paired with claude-theme-examples-dark for complete 50/50 Light and Dark coverage.",
+  "version": "3.0.0",
   "logo": "assets/logo.svg",
   "homepage": "https://github.com/anthropics/claude-plugins-official/tree/73c8cf3ea7e296057b467990f2f5d61b4c922260/plugins/theme-examples",
   "repository": "https://github.com/anthropics/claude-plugins-official",

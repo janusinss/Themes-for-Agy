@@ -44,12 +44,12 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/teletext-clouds-day.svg",
+      "src": "assets/teletext-clouds-day.webp",
       "rendering": "auto",
       "opacity": 1
     },
     "chat": {
-      "src": "assets/teletext-clouds-day.svg",
+      "src": "assets/teletext-clouds-day.webp",
       "rendering": "auto",
       "opacity": 0.44
     },

@@ -44,12 +44,12 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/plotter-tide.svg",
+      "src": "assets/plotter-tide.webp",
       "rendering": "auto",
       "opacity": 1
     },
     "chat": {
-      "src": "assets/plotter-tide.svg",
+      "src": "assets/plotter-tide.webp",
       "rendering": "auto",
       "opacity": 0.46
     },

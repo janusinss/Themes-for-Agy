@@ -44,12 +44,12 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/halftone-dawn.svg",
+      "src": "assets/halftone-dawn.webp",
       "rendering": "auto",
       "opacity": 1
     },
     "chat": {
-      "src": "assets/halftone-dawn.svg",
+      "src": "assets/halftone-dawn.webp",
       "rendering": "auto",
       "opacity": 0.45
     },
